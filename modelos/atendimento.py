@@ -1,6 +1,6 @@
 
 from datetime import datetime
-
+from servicos.diagnostico import ServicoDiagnostico
 
 class Atendimento:
     """Representa a chegada de um animal na clínica."""
@@ -13,6 +13,7 @@ class Atendimento:
         self.queixa = queixa
         self.emergencia = emergencia
         self.data_chegada = datetime.now()
+        self.diagnostico = ServicoDiagnostico()
 
     @property
     def prioridade(self):
