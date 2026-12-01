@@ -19,6 +19,7 @@ Desenvolver um sistema de gerenciamento de uma clínica veterinária, contemplan
 - [Combinações de estruturas de dados](docs/combinacoes.md)
 - [Diagnóstico veterinário](docs/diagnostico.md)
 - [Controle de estoque](docs/estoque.md)
+- [Prontuários, pagamentos e consumo](docs/prontuario-financeiro.md)
 
 ## Tecnologias
 
