@@ -61,3 +61,58 @@ Uma única fila FIFO convencional não permitiria priorizar emergências sem mod
 A seleção do próximo animal possui complexidade temporal O(1), pois basta verificar a disponibilidade da fila emergencial e consultar o início da fila correspondente.
 
 A chamada completa possui complexidade O(c), considerando c consultórios, devido à busca por um consultório disponível.
+
+## Combinação 3: Lista + Fila
+
+### Aplicação
+
+Controle de estoque com múltiplos lotes por produto.
+
+### Estruturas utilizadas
+
+Uma lista simplesmente encadeada armazena os produtos cadastrados. Cada produto contém uma fila de lotes organizada cronologicamente pela data de compra.
+
+### Classes envolvidas
+
+- ListaEncadeada
+- Fila
+- Produto
+- Lote
+- ServicoEstoque
+
+### Métodos envolvidos
+
+- cadastrar_produto()
+- buscar_produto()
+- adicionar_lote()
+- _inserir_lote_ordenado()
+- consumir_produto()
+- calcular_valor_consumo()
+- descartar_vencidos()
+- ajustar_inventario()
+
+### Justificativa
+
+A lista permite armazenar dinamicamente os produtos e localizar um produto específico pelo seu código.
+
+A fila permite consumir os lotes respeitando o comportamento FIFO, retirando primeiro as unidades adquiridas há mais tempo.
+
+A combinação separa o gerenciamento dos produtos do gerenciamento de seus lotes.
+
+### Desvantagem de utilizar uma única estrutura
+
+Uma única fila global misturaria lotes de produtos diferentes, dificultando a retirada de um medicamento específico sem interferir nos demais.
+
+Uma lista única contendo todos os lotes exigiria localizar repetidamente os lotes correspondentes ao produto e controlar manualmente a ordem de consumo.
+
+A combinação Lista + Fila representa melhor as responsabilidades de cada estrutura.
+
+### Complexidade computacional
+
+Considerando p produtos e l lotes do produto selecionado:
+
+- Busca do produto: O(p).
+- Consumo completo: O(p + l).
+- Inserção cronológica de lote: O(p + l).
+- Consulta ao primeiro lote de uma fila: O(1).
+- Retirada do primeiro lote da fila: O(1).
