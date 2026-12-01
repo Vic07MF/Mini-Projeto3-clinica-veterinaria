@@ -14,6 +14,10 @@ Desenvolver um sistema de gerenciamento de uma clínica veterinária, contemplan
 
 
 
+## Documentação técnica
+
+- [Combinações de estruturas de dados](docs/combinacoes.md)
+
 ## Tecnologias
 
 - Python
