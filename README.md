@@ -1,0 +1,25 @@
+# Clínica Veterinária — Estrutura de Dados
+
+Projeto acadêmico desenvolvido para a disciplina de Estrutura de Dados do curso de Inteligência Artificial da Fatec Rio Claro.
+
+## Objetivo
+
+Desenvolver um sistema de gerenciamento de uma clínica veterinária, contemplando todo o ciclo de atendimento, desde o cadastro do animal até o fechamento do prontuário e pagamento.
+
+## Estruturas de dados
+
+
+
+## Combinações de estruturas
+
+
+
+## Tecnologias
+
+- Python
+- CustomTkinter
+- Git e GitHub
+
+## Status
+
+Projeto em desenvolvimento incremental.
