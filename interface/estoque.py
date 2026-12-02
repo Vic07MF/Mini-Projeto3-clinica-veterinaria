@@ -164,6 +164,18 @@ class TelaEstoque(Pagina):
 
         def salvar():
             try:
+                texto_quantidade = quantidade.get().strip()
+
+                if not texto_quantidade.isdecimal():
+                    raise ValueError(
+                        "Informe uma quantidade inteira positiva."
+                    )
+
+                if int(texto_quantidade) <= 0:
+                    raise ValueError(
+                        "A quantidade deve ser maior que zero."
+                    )
+
                 self.servico.adicionar_lote(
                     codigo,
                     fornecedor.get(),
@@ -174,18 +186,6 @@ class TelaEstoque(Pagina):
                     if validade.get() else None,
                     int(texto_quantidade)
                 )
-
-                texto_quantidade = quantidade.get().strip()
-
-                if not texto_quantidade.isdigit():
-                    raise ValueError(
-                        "Informe uma quantidade inteira positiva."
-                    )
-
-                if int(texto_quantidade) <= 0:
-                    raise ValueError(
-                        "A quantidade deve ser maior que zero."
-                    )
 
                 janela.destroy()
                 self.atualizar()
