@@ -4,6 +4,8 @@
 
 Projeto acadêmico da disciplina de Estrutura de Dados do curso de Inteligência Artificial da Fatec Rio Claro.
 
+link explicativo: https://youtu.be/Ti89gD0tHFk?si=JLxiuOd9jxXLLfSs
+
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Interface](https://img.shields.io/badge/Interface-CustomTkinter-174E47) ![Testes](https://img.shields.io/badge/Testes-147_aprovados-398B80)
 
 ## Sobre o projeto
